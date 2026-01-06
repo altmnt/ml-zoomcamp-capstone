@@ -1,5 +1,11 @@
 # Adult Income Prediction - ML Zoomcamp Capstone Project
 
+## 🚀 Live Demo
+
+**Try it now:** [http://capstone1.a7e.top/](http://capstone1.a7e.top/)
+
+The model is deployed and ready to use! Visit the link above to test predictions with an interactive web interface.
+
 ## Problem Description
 
 This project predicts whether an individual's income exceeds $50,000 per year based on census data. This is a binary classification problem using the UCI Adult dataset (also known as Census Income dataset).
@@ -18,6 +24,9 @@ The **Adult Dataset** from the UCI Machine Learning Repository contains census d
 - **Test samples**: 16,281
 - **Features**: 14 attributes (6 continuous, 8 categorical)
 - **Target**: Income category (>50K or <=50K)
+
+YOU CAN DOWNLOAD IT HERE:
+https://www.cs.toronto.edu/~delve/data/adult/desc.html
 
 ### Features:
 - **Numerical**: age, fnlwgt, education-num, capital-gain, capital-loss, hours-per-week
